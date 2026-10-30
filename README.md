@@ -3,7 +3,7 @@
 A responsive frontend recreation of the Swiggy landing page built using HTML and CSS. This project focuses on creating a clean user interface, responsive layouts, and an engaging user experience inspired by the original Swiggy website.
 
 ---
-
+ 
 ## 📖 Overview
 
 This project was built to strengthen my frontend development skills by recreating a real-world food delivery platform interface. During development, I practiced layout design, responsive web development, typography, spacing, and component structuring.  
